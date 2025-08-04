@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Cumpleaños Mi Amor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="fondo-fiesta"></div>
+
+  <h1 class="titulo">🎉 Feliz Cumpleaños Mi Vida 🎉</h1>
+
+  <!-- Reproductor de música -->
+  <div class="musica-control">
+    <button id="playPauseBtn">🔊 Música</button>
+    <audio id="musica" loop>
+      <source src="musica.mp3" type="audio/mpeg" />
+      Tu navegador no soporta audio.
+    </audio>
+  </div>
+
+  <!-- Globos -->
+  <div class="globos">
+    <div class="globo rojo"></div>
+    <div class="globo dorado"></div>
+    <div class="globo rosa"></div>
+    <div class="globo azul"></div>
+  </div>
+
+  <!-- Video en lugar del pastel -->
+  <div class="video-cumple">
+    <video id="videoCumple" autoplay muted loop playsinline>
+      <source src="1.mp4" type="video/mp4" />
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+
+  <!-- Botón principal -->
+  <button id="mostrarDeseosBtn">Esto es para ti mi vida💝</button>
+
+  <!-- Sección de sobres -->
+  <section id="sobres" class="sobres oculto">
+    <h2>Esto es para ti 💌</h2>
+    <div id="sobres-container" class="sobres-grid"></div>
+  </section>
+
+  <!-- Mensaje final oculto -->
+  <div id="mensajeFinal" class="mensaje-final oculto">
+    <p>🎉 ¡Gracias por abrir todos tus mensajes! 🎉<br>Te amo con todo mi corazón 💖</p>
+    <button id="reiniciarBtn">¿Quieres ver todo esto otra vez? 🔁</button>
+  </div>
+
+  <script src="interaccion.js"></script>
+</body>
+</html>
